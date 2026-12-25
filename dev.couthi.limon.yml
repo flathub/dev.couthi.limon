@@ -17,8 +17,8 @@ modules:
     sources:
       - type: git
         url: https://invent.kde.org/couthi/limon.git
-        tag: 26.12.07
-        commit: c2fffb92605ff556838afb3915714b5bdc97a0e4
+        tag: 26.12.10
+        commit: f60d2a099ec9c784eb49a9243db3489738902555
         x-checker-data:
           type: git
           tag-pattern: ^(\d+\.\d+\.\d+)$
